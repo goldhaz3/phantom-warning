@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHANTOM-CHEATS // EXPOSED</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #080808;
+    color: #ddd;
+    font-family: monospace;
+    padding: 35px 22px;
+    min-height: 100vh;
+}
+
+main { max-width: 760px; margin: 60px auto; }
+
+.top {
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 3px;
+    border-bottom: 1px solid #292929;
+    padding-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(42px, 9vw, 82px);
+    line-height: .95;
+    letter-spacing: -5px;
+    margin: 65px 0 15px;
+    color: white;
+}
+
+.red { color: #ff2929; }
+
+.subtitle {
+    font-size: 11px;
+    color: #777;
+    letter-spacing: 2px;
+}
+
+.warning {
+    margin-top: 40px;
+    padding: 22px;
+    background: #170909;
+    border: 1px solid #762020;
+    animation: pulse 2s infinite;
+}
+
+.warning h2 {
+    color: #ff3030;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.warning p, section p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #aaa;
+}
+
+section {
+    margin-top: 55px;
+    padding-left: 20px;
+    border-left: 2px solid #303030;
+}
+
+section.dev { border-color: #ff2929; }
+
+h3 {
+    color: white;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.dev h3 { color: #ff3030; }
+
+section p { margin: 10px 0; }
+
+strong { color: white; }
+
+.contact {
+    margin-top: 50px;
+    font-size: 12px;
+    color: #777;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid red;
+}
+
+footer {
+    margin-top: 60px;
+    border-top: 1px solid #292929;
+    padding-top: 17px;
+    font-size: 10px;
+    color: #555;
+    letter-spacing: 2px;
+}
+
+@keyframes pulse {
+    0%, 100% { border-color: #762020; }
+    50% { border-color: #ff2929; }
+}
+
+@keyframes glitch {
+    0%, 94%, 100% { transform: none; }
+    95% { transform: translateX(3px); }
+    96% { transform: translateX(-3px); }
+    97% { transform: translateX(2px); }
+}
+
+h1 { animation: glitch 5s infinite; }
+
+@media(max-width:600px) {
+    main { margin-top: 35px; }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="sound" autoplay loop preload="auto">
+    <source src="KVELAS GICHMICH.mp3" type="audio/mpeg">
+</audio>
+
+<main>
+
+<div class="top">INDEPENDENT SECURITY DISCLOSURE // 16.12.2026</div>
+
+<h1>PHANTOM-CHEATS<br><span class="red">IS MALWARE.</span></h1>
+
+<div class="subtitle">INFO-STEALER // YOUR ACCOUNTS ARE THE TARGET.</div>
+
+<div class="warning">
+    <h2>!!! SECURITY WARNING !!!</h2>
+    <p>
+        Phantom-cheats is an information stealer.
+        It steals passwords, browser sessions, authentication
+        tokens and personal data.
+    </p>
+    <p><strong>DO NOT DOWNLOAD. DO NOT EXECUTE.</strong></p>
+</div>
+
+<section>
+    <h3>01 / TO USERS</h3>
+    <p>It's not a cheat. It's malware disguised as one.</p>
+    <p>Don't become their next stolen account.</p>
+</section>
+
+<section class="dev">
+    <h3>02 / TO THE SPREADERS</h3>
+    <p>Your Turkish asses are running out of places to hide.</p>
+    <p>Vodafone infrastructure. Mirror websites. HexCheats.</p>
+    <p>I know more than you think.</p>
+    <p>Your desperate attempts to hijack my accounts aren't going to do shit.</p>
+    <p><strong>STOP SPREADING MALWARE. THIS IS YOUR LAST WARNING.</strong></p>
+</section>
+
+<div class="contact">
+    CONTACT // <a href="https://t.me/haz3gold">@haz3gold</a>
+</div>
+
+<footer>NO MORE WARNINGS. END OF TRANSMISSION.</footer>
+
+</main>
+
+<script>
+const audio = document.getElementById("sound");
+audio.volume = 0.9;
+
+// Attempt autoplay immediately.
+audio.play().catch(() => {
+    // Retry silently in the background after first interaction.
+    const resume = () => {
+        audio.play().catch(() => {});
+        document.removeEventListener("click", resume);
+        document.removeEventListener("keydown", resume);
+    };
+    document.addEventListener("click", resume);
+    document.addEventListener("keydown", resume);
+});
+</script>
+
+</body>
+</html>
+```
