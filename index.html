@@ -127,7 +127,7 @@ h1 { animation: glitch 5s infinite; }
 <body>
 
 <audio id="sound" autoplay loop preload="auto">
-    <source src="KVELAS GICHMICH.mp3" type="audio/mpeg">
+    <source src="./KVELAS%20GICHMICH.mp3" type="audio/mpeg">
 </audio>
 
 <main>
@@ -173,21 +173,20 @@ h1 { animation: glitch 5s infinite; }
 
 <script>
 const audio = document.getElementById("sound");
-audio.volume = 0.9;
+audio.volume = 1;
 
-// Attempt autoplay immediately.
+// Attempt immediate playback
 audio.play().catch(() => {
-    // Retry silently in the background after first interaction.
-    const resume = () => {
-        audio.play().catch(() => {});
-        document.removeEventListener("click", resume);
-        document.removeEventListener("keydown", resume);
+    // No prompt. Resume on the visitor's first interaction.
+    const resumeAudio = () => {
+        audio.play().catch(console.error);
     };
-    document.addEventListener("click", resume);
-    document.addEventListener("keydown", resume);
+
+    document.addEventListener("click", resumeAudio);
+    document.addEventListener("keydown", resumeAudio);
+    document.addEventListener("touchstart", resumeAudio);
 });
 </script>
 
 </body>
 </html>
-```
